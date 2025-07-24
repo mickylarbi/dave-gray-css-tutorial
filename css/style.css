@@ -1,4 +1,35 @@
+html {
+  font-size: 22px;
+}
+
+body {
+}
+
+main {
+  font-family: monospace;
+}
+
+h1,
+h2 {
+  color: blue;
+}
+
+.gray {
+  color: gray;
+}
+
 p {
-    font-size: 64px;
-    color: purple
+  color: purple;
+}
+p {
+  color: red;
+}
+
+.highlight {
+  text-transform: uppercase;
+  background-color: gold;
+}
+
+#second {
+  font-style: italic;
 }
