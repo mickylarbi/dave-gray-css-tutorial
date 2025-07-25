@@ -1,26 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
 
 body {
   padding: 10%;
   font-size: 2rem;
-
   font-family: "Roboto", sans-serif;
 }
 
-/* input, button {
-  font: inherit
-} */
+a {
+  /* text-decoration: none;
+  cursor: pointer; */
+  color: hsl(207, 44%, 49%);
+}
 
-p {
-  /* text-decoration: underline; */
-  /* text-align: justify; */
-  /* text-indent: 2em; */
-  /* text-transform: capitalize; */
+a:visited {
+  color: purple;
+}
 
-  line-height: 1.5;
-  /* letter-spacing: 0.1em; */
-  /* word-spacing: 0.5em; */
+a:hover,
+a:focus {
+  color: hsl(207, 44%, 49%, 0.8);
+  /* background-color: gold; */
+}
 
-  /* font-weight: bold; */
-  /* font-style: italic; */
+a:active {
+  color: red;
 }
