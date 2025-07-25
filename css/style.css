@@ -1,27 +1,32 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
 
 body {
-  padding: 10%;
+  padding: 5% 10%;
   font-size: 2rem;
   font-family: "Roboto", sans-serif;
 }
 
-a {
-  /* text-decoration: none;
-  cursor: pointer; */
-  color: hsl(207, 44%, 49%);
+ol {
+  list-style: lower-alpha;
 }
 
-a:visited {
-  color: purple;
+ul {
+  line-height: 1.6;
+  color: blue;
+  text-align: center;
+  list-style-type: square;
+  /* list-style-image: url('../images/checkmark.png');  */
+  list-style-position: inside;
+  /* list-style: square url("../images/checkmark.png") inside; */
 }
 
-a:hover,
-a:focus {
-  color: hsl(207, 44%, 49%, 0.8);
-  /* background-color: gold; */
-}
-
-a:active {
+ul li:nth-child(even) {
   color: red;
+}
+
+ul ::marker {
+  color: red;
+  font-family: fantasy;
+  font-size: 1em;
+  content: "Only $5 >>"
 }
