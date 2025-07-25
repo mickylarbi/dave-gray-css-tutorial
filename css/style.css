@@ -7,51 +7,42 @@
 }
 
 body {
-  margin: 0.5rem;
+  font-size: 2rem;
   font-family: "Roboto", sans-serif;
-  text-align: center;
 }
 
-nav {
-  border: 2px solid #333;
-  border-radius: 2rem;
-  margin: 0 auto 1rem;
-  max-width: 600px;
-  font-size: 3rem;
-  line-height: 7rem;
+/* p {
+  background-color: lightgray;
 }
 
-h2 {
-  padding: 1rem;
-  background-color: gold;
-  border-radius: 2rem 2rem 0 0;
-}
+.opposite {
+  display: inline-block;
+  background-color: black;
+  color: whitesmoke;
+  margin-top: 100px;
+  padding: 4rem;
+  height: 200px;
+} */
 
 ul {
   list-style-type: none;
+  padding: 0.5rem;
+  text-align: right;
+  background-color: black;
+  margin: 0;
 }
 
 li {
-  border-top: 1px solid #333;
+  display: inline-block; /* makes element inline but allows for vertical margin and height values */
+  margin-inline: 0.5rem; /* only applies horizontal margin */
 }
 
 li a {
-  display: block;
-}
-
-li a,
-li a:visited {
+  color: white;
   text-decoration: none;
-  color: #333;
 }
 
 li a:hover,
 li a:focus {
-  background-color: #333;
-  color: whitesmoke;
-  cursor: pointer;
-}
-
-li:last-child a {
-  border-radius: 0 0 2rem 2rem;
+  text-decoration: underline;
 }
