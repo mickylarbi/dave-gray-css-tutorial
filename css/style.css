@@ -1,38 +1,118 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&family=Lobster&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
   font-family: "Roboto", sans-serif;
   font-size: 1.5rem;
+  min-height: 200vh;
 }
 
-.columns {
-  /* column-count: 4;
-  column-width: 250px; */
-  columns: 4 250px;
-  column-rule: 3px solid black;
-  column-gap: 3rem;
+.outer-container {
+  border: 3px dashed #000;
+  width: 75vw;
+  height: 85vh;
+  margin: 40px auto;
+  position: relative;
 }
 
-.columns p {
-  margin-top: 0;
+.inner-container {
+  border: 2px solid #00f;
+  width: 40vw;
+  height: 50vh;
+  margin: 200px auto;
+  /* position: relative; */
 }
 
-.columns h2 {
-  margin-top: 0;
-  background-color: #333;
-  color: white;
+.box {
+  width: 150px;
+  height: 150px;
+  color: #fff;
   padding: 1rem;
-  break-inside: avoid; /* This seems to be default behavior now. It prevents elements from being split between columns */
 }
 
-.columns .quote {
-  margin-top: 2rem;
-  font-size: 3rem;
+.absolute {
+  background-color: blue;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1; /* for ordering stacked elements, higher number indicates who will be on top... alternative implementation is to change the order in html */
+}
+
+.relative {
+  background-color: red;
+  position: relative;
+  top: 300px;
+  left: 100px;
+}
+
+.fixed {
+  background-color: green;
+  position: fixed;
+  top: 100px;
+}
+
+.sticky {
+  background-color: black;
+  position: sticky;
+  top: 0;
+}
+
+/*--------------------------------------*/
+
+html {
+  scroll-behavior: smooth; /* animates to a scroll position */
+}
+
+section {
+  height: 100vh;
+}
+
+.blue {
+  background-color: blue;
+}
+.red {
+  background-color: red;
+}
+.green {
+  background-color: green;
+}
+
+header,
+footer {
+  color: white;
   text-align: center;
-  color: black;
-  column-span: all;
+  height: 100px;
 }
 
-.nowrap {
-  white-space: nowrap;
+header {
+  position: sticky;
+  top: 0;
+  font-size: 5rem;
+}
+
+footer {
+  background-color: black;
+  position: sticky;
+  bottom: 0;
+  /* width: 100%; */
+}
+
+a:visited {
+  color: white;
+}
+
+.social {
+  background-color: royalblue;
+  color: white;
+  font-size: inherit;
+  padding: 1rem;
+  position: fixed;
+  top: 30%;
+  left: 0;
+  z-index: 1;
 }
