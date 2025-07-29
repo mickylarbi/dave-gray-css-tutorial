@@ -39,6 +39,7 @@ footer {
   background-color: #1e293b;
   color: whitesmoke;
   text-align: center;
+  z-index: 1;
 }
 
 header {
@@ -54,13 +55,14 @@ nav {
   justify-content: space-evenly;
 }
 
-nav a,
-nav a:visited {
+/* nav a, nav a:visited */
+/* nav a:link, nav a:visited */
+nav a:any-link {
   color: black;
 }
 
-nav a:hover,
-nav a:focus {
+/* nav a:hover, nav a:focus */
+nav :is(a:hover, a:focus) {
   color: hsla(0, 0%, 20%, 0.6);
 }
 
@@ -89,7 +91,13 @@ footer {
   flex-direction: column;
   align-items: center;
 }
-
+.card:target {
+  /* selected card */
+  border: 2px solid rebeccapurple;
+}
+.card:nth-child(odd) {
+  background-color: papayawhip;
+}
 .card figure {
   display: flex;
   flex-flow: column nowrap;
@@ -98,11 +106,45 @@ footer {
   border: 5px double #333;
   border-radius: 50%;
 }
+.card img[alt] {
+  /* images with the "alt" attribute */
+  border: 5px double #333;
+  border-radius: 50%;
+}
+.card img:not([alt]) {
+  /* image without the "alt" attribute */
+  border: 10px solid red;
+}
 .card figcaption {
   font-weight: bolder;
   font-size: 2rem;
   margin: 1rem;
   text-align: center;
+}
+.card figcaption::after {
+  content: "✨";
+  display: block;
+}
+/* .card figcaption::first-letter  */
+.card figcaption::first-line {
+  font-size: 3rem;
+}
+.card p {
+  position: relative;
+}
+.card p::before {
+  content: open-quote;
+  font-size: 1.5em;
+  position: absolute;
+  top: -0.25em;
+  left: -0.5em;
+}
+.card p::after {
+  content: close-quote;
+  font-size: 1.5em;
+  position: absolute;
+  top: -0.25em;
+  right: -0.5em;
 }
 
 /* || SMALL */
