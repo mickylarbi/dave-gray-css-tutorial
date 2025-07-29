@@ -88,7 +88,7 @@ main {
   justify-content: space-evenly;
   align-items: center;
   flex-flow: row wrap;
-  gap: (4vw, 15px);
+  gap: min(4vw, 15px);
 }
 
 footer {
